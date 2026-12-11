@@ -563,7 +563,19 @@
      "Casa Rocco es un espacio de cowork y taller dedicado a artistas, diseñadores, arquitectos. Fundado en 2026 junto a Javier Aranguri. (WIP)",
      "Casa Rocco is a coworking space and workshop for artists, designers and architects. Founded in 2026 together with Javier Aranguri. (WIP)"
     ],
-    "m": null
+      "m": {
+  "type": "image",
+  "fit": "x",
+  "src": [
+    "media/otros/casa-rocco/CR 01.png",
+       "media/otros/casa-rocco/CR 02.png",
+       "media/otros/casa-rocco/CR 03.png",
+       "media/otros/casa-rocco/CR 04.png",
+       "media/otros/casa-rocco/CR 05.png",
+       "media/otros/casa-rocco/CR 06.png",
+       "media/otros/casa-rocco/CR 07.png",
+       "media/otros/casa-rocco/CR 08.png"
+  ]
    },
    {
     "n": "Sol de Mayo",
